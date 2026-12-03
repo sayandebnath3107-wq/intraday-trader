@@ -4,7 +4,7 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 
 | Metric | Value |
 |---|---|
-| Trading days done | 1 / 60 |
+| Trading days done | 2 / 60 |
 | Current equity | Rs 100,000 |
 | Total net P&L (after all charges) | Rs 0 |
 | Average per day | Rs 0 |
@@ -19,6 +19,7 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 
 | Date | Trades | Net P&L | Equity | Note |
 |---|---|---|---|---|
+| 2026-12-02 | 0 | 0 | 100,000 | recovered after restart |
 | 2026-10-30 | 0 | 0 | 100,000 | no setup today: NIFTY opened +0.12% (needs <= +0.00%) |
 
 ## Last 20 trades
