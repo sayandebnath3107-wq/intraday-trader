@@ -4,7 +4,7 @@
  "day": {
   "date": "2026-12-03",
   "realized": 0.0,
-  "peak": 4262.77,
+  "peak": 4628.53,
   "entered": true,
   "halted": false,
   "halt_reason": "",
@@ -26,7 +26,7 @@
     "best": 3372.199951171875,
     "time": "2026-12-03T09:16:01.000163+05:30",
     "reason": "gap +3.89%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T11:50:00+05:30"
+    "checked_until": "2026-12-03T11:56:00+05:30"
    },
    "ADANIPORTS.NS": {
     "side": -1,
@@ -38,7 +38,7 @@
     "best": 1904.199951171875,
     "time": "2026-12-03T09:16:01.000163+05:30",
     "reason": "gap +2.48%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T11:50:00+05:30"
+    "checked_until": "2026-12-03T11:56:00+05:30"
    },
    "ICICIBANK.NS": {
     "side": -1,
@@ -50,7 +50,7 @@
     "best": 1645.300048828125,
     "time": "2026-12-03T09:16:01.000163+05:30",
     "reason": "gap +1.28%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T11:50:00+05:30"
+    "checked_until": "2026-12-03T11:56:00+05:30"
    },
    "HINDALCO.NS": {
     "side": -1,
@@ -62,7 +62,7 @@
     "best": 908.7000122070312,
     "time": "2026-12-03T09:16:01.000163+05:30",
     "reason": "gap +1.07%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T11:50:00+05:30"
+    "checked_until": "2026-12-03T11:56:00+05:30"
    }
   },
   "ctx": {
@@ -394,16 +394,16 @@
   "finalized": false,
   "index_gap": -0.00438,
   "live": {
-   "time": "11:51",
+   "time": "11:57",
    "realized": 0.0,
-   "unrealized": 3875.27,
+   "unrealized": 4628.53,
    "last": {
     "TRENT.NS": 3406.6,
-    "ADANIPORTS.NS": 1911.0,
-    "ICICIBANK.NS": 1648.5,
-    "HINDALCO.NS": 910.1
+    "ADANIPORTS.NS": 1907.2,
+    "ICICIBANK.NS": 1642.2,
+    "HINDALCO.NS": 909.85
    },
-   "total": 3875.27
+   "total": 4628.53
   }
  }
 }
