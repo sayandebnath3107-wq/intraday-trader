@@ -15,16 +15,16 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 | Total trades | 0 |
 | Win rate | 0% |
 
-## Today 2026-12-03 (live, updated 10:57 IST)
+## Today 2026-12-03 (live, updated 11:03 IST)
 
-**Day P&L: Rs +3,390** (booked Rs +0, open Rs +3,390) | Status: holding
+**Day P&L: Rs +2,221** (booked Rs +0, open Rs +2,221) | Status: holding
 
 | Stock | Side | Qty | Entry | Last | Stop | Open P&L |
 |---|---|---|---|---|---|---|
-| TRENT.NS | SHORT | 36 | 3447.27 | 3398.1 | 3482.78 | +1,770 |
-| ADANIPORTS.NS | SHORT | 65 | 1909.33 | 1913.5 | 1929.0 | -271 |
-| ICICIBANK.NS | SHORT | 75 | 1660.1 | 1648.6 | 1677.21 | +862 |
-| HINDALCO.NS | SHORT | 135 | 922.32 | 914.7 | 931.83 | +1,029 |
+| TRENT.NS | SHORT | 36 | 3447.27 | 3413.4 | 3482.78 | +1,219 |
+| ADANIPORTS.NS | SHORT | 65 | 1909.33 | 1916.8 | 1929.0 | -486 |
+| ICICIBANK.NS | SHORT | 75 | 1660.1 | 1655.7 | 1677.21 | +330 |
+| HINDALCO.NS | SHORT | 135 | 922.32 | 913.75 | 931.83 | +1,157 |
 
 
 ## Daily results
