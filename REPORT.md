@@ -15,6 +15,11 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 | Total trades | 4 |
 | Win rate | 50% |
 
+## Today 2026-12-04 (live, updated 09:59 IST)
+
+**Day P&L: Rs +0** (booked Rs +0, open Rs +0) | Status: no setup today: NIFTY opened +0.11% (needs <= +0.00%)
+
+
 ## Daily results
 
 | Date | Trades | Net P&L | Equity | Note |
