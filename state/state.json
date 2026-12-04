@@ -1,13 +1,13 @@
 {
- "equity": 100000.0,
- "days_done": 2,
+ "equity": 101401.95,
+ "days_done": 3,
  "day": {
   "date": "2026-12-03",
-  "realized": 0.0,
+  "realized": 1401.95,
   "peak": 5254.86,
   "entered": true,
   "halted": false,
-  "halt_reason": "",
+  "halt_reason": "recovered after restart",
   "traded": [
    "TRENT.NS",
    "ADANIPORTS.NS",
@@ -15,56 +15,7 @@
    "HINDALCO.NS"
   ],
   "n_trades": 4,
-  "positions": {
-   "TRENT.NS": {
-    "side": -1,
-    "qty": 36,
-    "entry": 3447.27,
-    "stop": 3482.78,
-    "target": 0.0,
-    "risk": 35.52,
-    "best": 3372.199951171875,
-    "time": "2026-12-03T09:16:01.000163+05:30",
-    "reason": "gap +3.89%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T13:41:00+05:30"
-   },
-   "ADANIPORTS.NS": {
-    "side": -1,
-    "qty": 65,
-    "entry": 1909.33,
-    "stop": 1929.0,
-    "target": 0.0,
-    "risk": 19.67,
-    "best": 1902.0999755859375,
-    "time": "2026-12-03T09:16:01.000163+05:30",
-    "reason": "gap +2.48%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T13:41:00+05:30"
-   },
-   "ICICIBANK.NS": {
-    "side": -1,
-    "qty": 75,
-    "entry": 1660.1,
-    "stop": 1677.21,
-    "target": 0.0,
-    "risk": 17.1,
-    "best": 1637.0,
-    "time": "2026-12-03T09:16:01.000163+05:30",
-    "reason": "gap +1.28%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T13:41:00+05:30"
-   },
-   "HINDALCO.NS": {
-    "side": -1,
-    "qty": 135,
-    "entry": 922.32,
-    "stop": 931.83,
-    "target": 0.0,
-    "risk": 9.5,
-    "best": 908.7000122070312,
-    "time": "2026-12-03T09:16:01.000163+05:30",
-    "reason": "gap +1.07%, NIFTY gap -0.44%",
-    "checked_until": "2026-12-03T13:41:00+05:30"
-   }
-  },
+  "positions": {},
   "ctx": {
    "global_score": -0.519,
    "global_detail": {
@@ -391,7 +342,7 @@
     "^NSEI": 25893.25
    }
   },
-  "finalized": false,
+  "finalized": true,
   "index_gap": -0.00438,
   "live": {
    "time": "13:42",
