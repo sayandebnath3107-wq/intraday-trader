@@ -2,3 +2,4 @@ date,trades,net_pnl,equity,hit_target,halt_reason
 2026-10-30,0,0.0,100000.0,False,no setup today: NIFTY opened +0.12% (needs <= +0.00%)
 2026-12-02,0,0.0,100000.0,False,recovered after restart
 2026-12-03,4,1401.95,101401.95,False,recovered after restart
+2026-12-04,0,0.0,101401.95,False,no setup today: NIFTY opened +0.11% (needs <= +0.00%)
