@@ -2,341 +2,317 @@
  "equity": 101401.95,
  "days_done": 5,
  "day": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "realized": 0.0,
   "peak": 0.0,
   "entered": false,
   "halted": false,
-  "halt_reason": "recovered after restart",
+  "halt_reason": "",
   "traded": [],
   "n_trades": 0,
   "positions": {},
   "ctx": {
-   "global_score": -1.0,
+   "global_score": -0.996,
    "global_detail": {
-    "^GSPC": -2.5,
-    "^IXIC": -2.63,
-    "^N225": -1.1,
-    "^HSI": -0.49,
-    "^FTSE": -0.92,
-    "CL=F": -0.17,
-    "USDINR=X": 0.12
+    "^GSPC": -0.54,
+    "^IXIC": -0.4,
+    "^N225": -3.76,
+    "^HSI": -0.88,
+    "^FTSE": -0.31,
+    "CL=F": 0.73,
+    "USDINR=X": -0.62
    },
-   "vix": 14.449999809265137,
-   "market_news_score": 0.354,
+   "vix": 14.850000381469727,
+   "market_news_score": 0.117,
    "market_headlines": [
-    "AU Small Finance Bk raises Rs 6,000 cr via QIP",
-    "SAT asks Sebi to share additional data sought by Jane Street",
-    "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
-    "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
-    "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
-    "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
-    "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
-    "S&amp;P 500 tumbles 2%, Dow drops 1,200 points in a near wipeout on Wall St: Stock Market Live Updates",
-    "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in Bengaluru",
-    "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty"
+    "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+    "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
+    "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+    "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+    "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
+    "India bonds gain as inflation print undershoots forecasts",
+    "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
+    "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
+    "Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list",
+    "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?"
    ],
    "stock_news": {
-    "RELIANCE.NS": -0.438,
-    "HDFCBANK.NS": 0.444,
-    "ICICIBANK.NS": 0.444,
-    "INFY.NS": 0.0,
-    "TCS.NS": 0.316,
-    "SBIN.NS": 0.286,
-    "AXISBANK.NS": 0.222,
-    "KOTAKBANK.NS": 0.118,
-    "LT.NS": 0.625,
-    "ITC.NS": 0.444,
-    "BHARTIARTL.NS": 0.308,
+    "RELIANCE.NS": 0.25,
+    "HDFCBANK.NS": 0.5,
+    "ICICIBANK.NS": 0.667,
+    "INFY.NS": 0.688,
+    "TCS.NS": 0.667,
+    "SBIN.NS": 0.214,
+    "AXISBANK.NS": 0.421,
+    "KOTAKBANK.NS": 0.0,
+    "LT.NS": 0.25,
+    "ITC.NS": 0.688,
+    "BHARTIARTL.NS": -0.133,
     "HINDUNILVR.NS": 0.0,
-    "BAJFINANCE.NS": 0.5,
-    "MARUTI.NS": 0.842,
-    "SUNPHARMA.NS": 0.417,
-    "TITAN.NS": 0.308,
-    "ULTRACEMCO.NS": 0.235,
-    "ASIANPAINT.NS": 0.444,
-    "HCLTECH.NS": 0.0,
-    "WIPRO.NS": 0.154,
-    "TECHM.NS": 0.357,
-    "NTPC.NS": 0.5,
-    "POWERGRID.NS": 0.375,
-    "ONGC.NS": 0.462,
-    "COALINDIA.NS": 0.125,
-    "TATASTEEL.NS": 0.125,
-    "JSWSTEEL.NS": -0.083,
-    "HINDALCO.NS": 0.375,
+    "BAJFINANCE.NS": 0.417,
+    "MARUTI.NS": 0.611,
+    "SUNPHARMA.NS": 0.0,
+    "TITAN.NS": 0.727,
+    "ULTRACEMCO.NS": 0.0,
+    "ASIANPAINT.NS": 0.308,
+    "HCLTECH.NS": 0.545,
+    "WIPRO.NS": 0.0,
+    "TECHM.NS": 0.3,
+    "NTPC.NS": 0.167,
+    "POWERGRID.NS": 0.571,
+    "ONGC.NS": 0.25,
+    "COALINDIA.NS": 0.375,
+    "TATASTEEL.NS": 0.25,
+    "JSWSTEEL.NS": 0.5,
+    "HINDALCO.NS": 0.0,
     "ADANIENT.NS": 0.0,
-    "ADANIPORTS.NS": 0.417,
-    "M&M.NS": 0.364,
-    "BAJAJFINSV.NS": 0.357,
-    "INDUSINDBK.NS": -0.417,
-    "DRREDDY.NS": 0.5,
-    "CIPLA.NS": 0.444,
-    "EICHERMOT.NS": 0.5,
-    "HEROMOTOCO.NS": 0.533,
-    "BPCL.NS": 0.444,
-    "GRASIM.NS": 0.3,
-    "NESTLEIND.NS": 0.286,
-    "TRENT.NS": 0.364,
-    "BEL.NS": 0.786
+    "ADANIPORTS.NS": 0.0,
+    "M&M.NS": 0.222,
+    "BAJAJFINSV.NS": 0.462,
+    "INDUSINDBK.NS": 0.267,
+    "DRREDDY.NS": 0.364,
+    "CIPLA.NS": 0.786,
+    "EICHERMOT.NS": 0.357,
+    "HEROMOTOCO.NS": -0.471,
+    "BPCL.NS": 0.167,
+    "GRASIM.NS": 0.0,
+    "NESTLEIND.NS": -0.4,
+    "TRENT.NS": 0.286,
+    "BEL.NS": 0.643
    },
    "stock_headlines": {
     "RELIANCE.NS": [
-     "Why Reliance Industries shares plunged 3%? \u20b964,800 crore wiped out in a day! What\u2019s next for RIL shareholders? - Livemint",
-     "Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",
-     "Reliance Shares Slide 4th Day, Market Cap Erodes - Rediff MoneyWiz"
+     "Reliance Industries shares drop 21% from Jan peak, but Motilal Oswal sees 18% upside as a key overhang cle - The Economic Times",
+     "Reliance Industries shares climb 3 percent as Jio Platforms sets IPO price band - DD News",
+     "Stocks to Watch Today, Dec 14: Maruti, BHEL, Reliance, PI Industries in Focus - NiftyTrader"
     ],
     "HDFCBANK.NS": [
-     "Macquarie target does not imply much upside for HDFC Bank shares but there lies an opportunity - CNBC TV18 - LinkedIn",
-     "HDFC Bank Limited Announces Postal Ballot for Re-appointment of Directors - Nasdaq",
-     "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo"
+     "HDFC Bank shares holds flat after early gains fade - BusinessLine",
+     "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+     "HDFC Bank holds flat after early gains fade - TradingView"
     ],
     "ICICIBANK.NS": [
-     "ICICI Bank prices $60 million floating rate notes under GMTN programme - scanx.trade",
-     "Macquarie target does not imply much upside for HDFC Bank shares but there lies an opportunity - CNBC TV18 - LinkedIn",
-     "ICICI Bank Limited (IBN) Stock Price and Data - Business Insider"
+     "ICICI Bank climbs Monday, outperforms market - MarketWatch",
+     "HDFC Bank, ICICI Bank, SBI: Global Investors Are Warming To India. Which Banks Could See Fresh Foreign Money? - NDTV Profit",
+     "ICICI Bank to end free insurance, INOX movie benefits on select credit cards from 15 December: Check affected cards - Livemint"
     ],
     "INFY.NS": [
-     "Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower - Kotak Neo",
-     "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Australia",
-     "Infosys: Company Profile, Key People, Funding & Financials - TechGraph"
+     "Infosys Limited (INFY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "Weekly Recap: Nuvama sees Titan market-share gains and Infosys AI deal - TradingView",
+     "Infosys Limited (INFY.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada"
     ],
     "TCS.NS": [
-     "Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower - Kotak Neo",
-     "TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky",
-     "TCS bags multi-year AI-led IT transformation deal from Belgium\u2019s Agfa - The Times of India"
+     "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Australia",
+     "TCS Launches 10th Gemini Experience Center With Google Cloud; Shares Fall 1.14% - HDFC Sky",
+     "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster"
     ],
     "SBIN.NS": [
-     "PSU Bank Stocks End Mixed as Central Bank of India Gains Nearly 6% While PNB and SBI Shares Slip - Kotak Neo",
      "SBI FUNDS MANAGEMENT LTD Share Price - Upstox",
-     "SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live NSE/BSE - CNBC TV18"
+     "PNB, SBI, other PSU bank shares fall up to 4.5% as SC revises pension norms of retired govt bank officials - Moneycontrol.com",
+     "SBI Life Insurance to join Goldman Sachs virtual corporate day on Dec 18 - scanx.trade"
     ],
     "AXISBANK.NS": [
-     "Axis Bank , outperforms competitors - MarketWatch",
-     "LIC, Government of Singapore\u2019s GIC, Government of Malaysia\u2019s Khazanah among largest investors in Oyo paren - The Economic Times",
-     "Sensex, Nifty Tumble as US Fed Rate Hike Weighs on Markets - Rediff MoneyWiz"
+     "Axis Bank Q2FY27 consolidated net profit up 37.7% YoY to \u20b97,665.90 crore - scanx.trade",
+     "REG - Axis Bank Ltd Axis Bank Ltd (AXBA) - Update - TradingView",
+     "Axis Bank, ITC among 3 stocks with bullish chart set-up, says Hitesh Rathi - Business Standard"
     ],
     "KOTAKBANK.NS": [
-     "Kotak Mahindra Bank completes \u20b9252.74 crore purchase of KMIL's non-treasury investments - scanx.trade",
-     "Kotak Mahindra Bank falls Thursday, underperforms competitors - MarketWatch",
-     "Kotak Mahindra Bank to attend Citi investor tour in Mumbai on Dec 15 - scanx.trade"
+     "Kotak Mahindra Bank restores services after cloud security incident - scanx.trade",
+     "Kotak Mahindra Bank rises Monday, outperforms market - MarketWatch",
+     "Kotak Bank outage hits Net banking, UPI, apps & ATMs - BusinessLine"
     ],
     "LT.NS": [
-     "Larsen & Toubro slides Thursday, still outperforms market - MarketWatch",
-     "L&T Shares Gain On Winning Residential Projects Worth Up To Rs 2,500 Cr In Mumbai Region - BW Businessworld",
-     "NSE Market Capitalisation Crosses Rs 6 Lakh Crore as Shares Rally Over 40% in Two Months - DD India"
+     "Larsen & Toubro Announces NVIDIA's \u20b9218.60 Crore LTN Compute Stake - Multibagg AI",
+     "NVIDIA invests \u20b9218.60 crore for 14.04% stake in LTN Compute - scanx.trade",
+     "News by CNBC TV18 on TradingView, 2026-12-14 \u2014 cnbctv:862dfe412094b:0 - TradingView"
     ],
     "ITC.NS": [
-     "GST Cancellation 2026: Stock & Capital Goods ITC Reversal \u2013 Section 29(5) & Rule 44 - TaxGuru",
-     "ITC HOTELS LIMITED Share Price: Fundamental Analysis Today - Univest",
-     "Milky Mist Dairy Food Limited Share Price - Upstox"
+     "ITC Infotech acquires 11% stake in Happiest Minds from promoters - scanx.trade",
+     "Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty and Sensex on Monday - The Economic Times",
+     "ITC Ltd Completes 11% Happiest Minds Stake Acquisition - Multibagg AI"
     ],
     "BHARTIARTL.NS": [
-     "BHARTIARTL Share Price Today - Bharti Airtel on NSE/BSE - scanx.trade",
-     "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting agai - The Economic Times",
-     "Airtel Vs Jio Vs Vodafone: CLSA Sees Dominant Duo's Telecom Revenue Share Rising To 86% By FY29 - NDTV Profit"
+     "F&O ban list 14 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 934.33% - scanx.trade",
+     "Weekly Recap: Cybersecurity partnership talks and ARPU growth - TradingView",
+     "Stock markets drift lower in early trade - The Hindu"
     ],
     "HINDUNILVR.NS": [
-     "Hindustan Unilever says AI has lifted its marketing returns by 10% - PRESS Insider",
-     "Hindustan Unilever slides Thursday, underperforms competitors - MarketWatch",
-     "How HUL Is Revolutionising Operations With AI - Rediff.com"
+     "Fight for soaps and creams: How India's changing shopping habits found new consumer winners in 2026 - The Economic Times",
+     "Milky Mist Dairy Food Limited Share Price - Upstox",
+     "Dove launches \u2018Sinkfluencing\u2019 campaign to promote Derma Face+ cleansers - ET BrandEquity"
     ],
     "BAJFINANCE.NS": [
-     "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-     "Bajaj Finance falls Thursday, still outperforms market - MarketWatch",
-     "Stock markets turn negative after initial gains; IT, metal stocks drag - The Hindu"
+     "Bajaj Finance invests $1 mn in Vaani AI to scale multilingual voice tech - Business Standard",
+     "Bajaj Finance invests $1 mn in Vaani AI for speech tech - Express Computer",
+     "Bajaj Finance invests $1 million in Vaani AI to scale voice technology - BusinessLine"
     ],
     "MARUTI.NS": [
-     "Maruti Suzuki: Market Share Recovery To New Launches, Key Reasons Behind Motilal Oswal's 'Buy' Call - NDTV Profit",
-     "Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal - Moneycontrol.com",
-     "Maruti Suzuki Stock And Other India Export Winners From EU And Canada Trade Talks - Simply Wall St"
-    ],
-    "SUNPHARMA.NS": [
-     "Top stocks to buy today: Stock recommendations for December 10, 2026; check list - The Times of India",
-     "Breaking News - AU High Court Confirms Pharma Formulation Patents Are INEXTENSIBLE in PTE Win for Sun Pharma & GBMA - Pearce IP",
-     "Gland Pharma Gets USFDA Nod for New Site & Levetiracetam - Rediff MoneyWiz"
+     "Maruti Suzuki shares fall over 3% as supplier fire threatens production - Business Standard",
+     "Stocks to Watch Today December 14: Sun Pharma, Vedanta, Maruti Suzuki, JSW Energy, HDFC Life, Aurobindo Pharma, Prestige Estates and More - Kotak Neo",
+     "Stocks to Watch Today, Dec 14: Maruti, BHEL, Reliance, PI Industries in Focus - NiftyTrader"
     ],
     "TITAN.NS": [
-     "Titan signs agreement to acquire Holcim\u2019s AAC business in Romania - scanx.trade",
-     "Knightscope, Inc. Enters $30,000,000 At The Market Offering Agreement - Nasdaq",
-     "Knightscope Opens $30 Million ATM Offering With Titan Partners - TradingView"
-    ],
-    "ULTRACEMCO.NS": [
-     "UltraTech Cement climbs Thursday, outperforms competitors - MarketWatch",
-     "UltraTech Cement faces \u20b914.95 crore GST demand; \u20b918.62 crore demand against JSW Cement dropped - ET Realty",
-     "Market leaders may deliver better returns than cheaper rivals, says Dipan Mehta - CNBC TV18"
+     "Titan shares slips as \u20b92,500 cr debt issue in focus - BusinessLine",
+     "Titan Company allots \u20b92,275 crore NCDs on private placement basis - scanx.trade",
+     "Weekly Recap: Nuvama sees Titan market-share gains and Infosys AI deal - TradingView"
     ],
     "ASIANPAINT.NS": [
-     "Asian Paints (India) slides Thursday, still outperforms market - MarketWatch",
-     "Stock markets close flat after US Fed rate hike; NSE IPO in focus - DD News",
-     "MONOMARK ENGINEERING (INDIA) LTD. Fact Sheet - Equitymaster"
+     "Asian Paints explores shared journeys through new home makeover series - Campaign India",
+     "Shalimar Paints 2.0: From ~600 cr standalone to \u20b920000 cr merged entity - Investing.com India",
+     "Stocks to watch, Dec 14: IndiGo, Arvind, Pearl Global, Vedanta, IOC, Asian Paints, BHEL, Maruti, Patanjali Foods - Upstox"
     ],
     "HCLTECH.NS": [
-     "HCL Technologies Share Price Fall Streak: Key Price Data - Univest",
-     "Top Gainers & Losers Today, December 10, 2026 at 3:30 PM IST - HDFC Sky",
-     "Infosys, TCS, HCL Tech, other IT stocks fall up to 3%, snap four-day winning streak. Here\u2019s why - The Economic Times"
-    ],
-    "WIPRO.NS": [
-     "Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower - Kotak Neo",
-     "Encube Ethicals Ltd Shares List; Begin Trading at a Premium of ~45% on BSE After Massive Subscription - Kotak Neo",
-     "Coal India Share Price Gains Over 1% Intraday After PSU Bags \u20b98,000 Crore Solar Power Project in Rajasthan - Kotak Neo"
+     "Weekly Recap: Guardian Life Insurance tech transfer and fund clarification - TradingView",
+     "Quick Heal Technologies hits 10% upper circuit; stock up 81% in 9 sessions - Business Standard",
+     "Wipro, HCL Tech Have Higher Cybersecurity Exposure; Jefferies Sees PQC-Led Growth Opportunity - NDTV Profit"
     ],
     "TECHM.NS": [
-     "Tech Mahindra slides Thursday, underperforms market - MarketWatch",
-     "NIFTY IT tumbles 2%: Infosys, TCS, Tech Mahindra slide; Mphasis block deal adds to focus - Upstox",
-     "Stock markets turn negative after initial gains; IT, metal stocks drag - The Hindu"
+     "Mutual Funds\u2019 Estimated Buying Hits \u20b996,169 Crore in November; Tech Mahindra Tops the List - Dalal Street Investment Journal",
+     "Tech Mahindra slips Monday, outperforms competitors - MarketWatch",
+     "Sensex, Nifty trade in red but analysts see strong tailwinds for D-Street to hit record highs. What are th - The Economic Times"
     ],
     "NTPC.NS": [
-     "Om Power Transmission Secures NTPC Renewable Energy Order; Shares Rise 2.49% - HDFC Sky",
-     "NTPC Green Energy appoints Sarit Maheshwari as MD, Nagendra Mishra as CFO - scanx.trade",
-     "Om Power Transmission Ltd receives NOA from NTPC Renewable Energy ltd | EquityBulls - Howl.Link"
+     "Why US stocks are up today: US stocks open muted as AI sector seesaws after losses - The Economic Times",
+     "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box - Business Standard",
+     "Stock markets drift lower in early trade - The New Indian Express"
     ],
     "POWERGRID.NS": [
-     "Power Grid Corporation incorporates India-Nepal transmission joint venture - scanx.trade",
-     "Stocks to Watch Today December 10: Power Grid, Mphasis, SAIL, Coal India, HFCL, Zydus Lifesciences and More - Kotak Neo",
-     "Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis - Business Standard"
+     "Stock Picks Today: Hero MotoCorp, Paytm, Sun Pharma, Power Grid And More On Brokerages' Radar - NDTV Profit",
+     "New study explains how society and technology shape power grid behavior - Tech Xplore",
+     "How will utility affordability evolve under BAAJA and the evolution of public trust? - Factor This"
     ],
     "ONGC.NS": [
-     "ONGC receives GST demand of \u20b952.23 crore from Mumbai tax authorities - scanx.trade",
-     "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy? - Livemint",
-     "ONGC Subsidiary Incorporates OVIO PCB B.V. in Netherlands - scanx.trade"
+     "THE GAS WAS ONGC'S. THE CHEQUE IS THE GOVERNMENT'S - BW Businessworld",
+     "Top 30 Stocks for New Investors in 2026 - Samco",
+     "Reliance agrees to pay Centre Rs 16,371 crore to settle KG-D6 gas dispute - DD India"
     ],
     "COALINDIA.NS": [
-     "Coal India Share Price Gains Over 1% Intraday After PSU Bags \u20b98,000 Crore Solar Power Project in Rajasthan - Kotak Neo",
-     "Coal India Signs MoU for Nickel Mining Investment in Canada; Shares Rise 0.05% - HDFC Sky",
-     "SECL IPO: Coal India Subsidiary Eyes $800 Million Share Sale, Targets December 2026 DRHP Filing - Indian Masterminds"
+     "Pace Digitek Secures \u20b91,073.74 Crore Coal India BESS Order; Shares Rise 2.97% - HDFC Sky",
+     "India\u2019s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera",
+     "India\u2019s Coal Imports Decline 5.83% in August 2026 - DD News"
     ],
     "TATASTEEL.NS": [
-     "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart - Upstox",
-     "Tata Steel to Launch INR 16,756 Crore Open Offer for 26% Stake in APL Apollo - Tube & Pipe India",
-     "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views - Livemint"
+     "Tata Steel's Rs 16,756 crore APL Apollo open offer: How much can investors make? - The Economic Times",
+     "Tata Steel: NCLT approves amalgamation with Neelachal Ispat - scanx.trade",
+     "Tata Steel NCLT Cuttack Approves Neelachal Amalgamation - Multibagg AI"
     ],
     "JSWSTEEL.NS": [
-     "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart - Upstox",
-     "Nifty breaks 4-day winning streak as US Fed\u2019s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top losers - BusinessLine",
-     "BEL, M&M, RIL, JSW Steel top gainers and losers on Nifty and Sensex on Thursday - The Economic Times"
-    ],
-    "HINDALCO.NS": [
-     "Hindalco Subsidiary Novelis Enters $290.8 Million Bond Agreement - scanx.trade",
-     "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels - Livemint",
-     "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy? - Livemint"
+     "Hindalco shares upgraded by Macquarie on favourable risk-reward; check it's top metal pick - TradingView",
+     "Anand Seamless Limited Share Price - Upstox",
+     "Hindalco shares upgraded by Macquarie on favourable risk-reward; check it's top metal pick - CNBC TV18 - LinkedIn"
     ],
     "ADANIENT.NS": [
-     "Compare with Adani Enterprises - Equitymaster",
-     "Stock Of The Day \n\nBuy Adani Power Futures:\nSL 183 Tgt 189, 191, 193\nPost block deal, stock is at good level. \n\nZydus Life Futures:\nCompany entered an exclusive license for a big drug\n\nPB Fin Tech Futures:\nMarket expecting final IRDA guidelines will be less stringent\n\n#StockOfTheDay #AdaniPower #ZydusLife #PBFintech #Policybazaar #BlockDeal - Facebook",
-     "Adani Enterprises\u2019 NCD issue attracts 3x bids on day 1 - The Economic Times"
-    ],
-    "ADANIPORTS.NS": [
-     "Stock Of The Day \n\nBuy Adani Power Futures:\nSL 183 Tgt 189, 191, 193\nPost block deal, stock is at good level. \n\nZydus Life Futures:\nCompany entered an exclusive license for a big drug\n\nPB Fin Tech Futures:\nMarket expecting final IRDA guidelines will be less stringent\n\n#StockOfTheDay #AdaniPower #ZydusLife #PBFintech #Policybazaar #BlockDeal - Facebook",
-     "GQG Partners trims Adani Power stake through bulk deals - PropNewsTime",
-     "GQG EXITING. INDIA TAKES OVER ADANI. - BW Businessworld"
+     "Weekly Recap: Rs 15,000 crore share sale draws bids and copper wire debut - TradingView",
+     "Adani Enterprises Ltd (ADANIENT) Financials: Income Statement, Balance Sheet and Cash Flow - TechGraph",
+     "Augmont Enterprises Ltd (AUGMONT) Share Price - Business Today"
     ],
     "M&M.NS": [
-     "Mahindra & Mahindra to host investor day in Mumbai on March 8, 2027 - scanx.trade",
-     "Top Gainers & Losers Today, December 10, 2026 at 12:00 PM IST - HDFC Sky",
-     "Stock markets turn negative after initial gains; IT, metal stocks drag - The Hindu"
+     "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",
+     "Mahindra & Mahindra total sales rise to 103,401 units in Nov-26 - scanx.trade",
+     "TPG-backed Indian digital lender Fibe's IPO fully subscribed - ETCFO.com"
     ],
     "BAJAJFINSV.NS": [
-     "Bajaj Finserv advances Thursday, outperforms competitors - MarketWatch",
-     "Bajaj Holdings Shares Jump 4% After Recent Sell-Off: Is Buying Interest Returning? - Equitypandit",
-     "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18"
+     "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
+     "Top Gainers & Losers Today, December 14, 2026 at 12:00 PM IST - HDFC Sky",
+     "Stock markets drift lower in early trade - The Hindu"
     ],
     "INDUSINDBK.NS": [
-     "IndusInd Bank probe: SAT rejects Khurana's plea for wider document access - Business Standard",
-     "IndusInd Bank falls Thursday, underperforms competitors - MarketWatch",
-     "IndusInd Bank probe: SAT rejects Arun Khurana\u2019s demand for 1.7 TB email dump from SEBI - Moneycontrol.com"
+     "IndusInd Bank holds Dec 14 investor meet with Axis, SBI MF - scanx.trade",
+     "IndusInd Bank Trading Window Closure Q3 FY27 - Kalkine India",
+     "ICICI Bank climbs Monday, outperforms market - MarketWatch"
     ],
     "DRREDDY.NS": [
-     "Seven Stocks To Buy Today, December 10: Bharat Dynamics, Dr Reddy's, Punjab National Bank, Birlasoft, And More - NDTV Profit",
-     "ENCUBE ETHICALS LIMITED Share Price - Upstox",
-     "Galaxy Surfactants Board Approves Splitting Each \u20b910 Share into Five \u20b92 Shares | EquityBulls - Howl.Link"
+     "Dr. Reddy's Laboratories Limited Discloses Fire Incident at Srikakulam Facility - Nasdaq",
+     "RDY: SEC Form 6-K filed by Dr. Reddy's Laboratories Ltd - Quantisnow",
+     "Dr. Reddy\u2019s Receives INR 12,11,446 GST Penalty Order | RDY SEC Filing - Form 6-K - StockTitan"
     ],
     "CIPLA.NS": [
-     "ENCUBE ETHICALS LIMITED Share Price - Upstox",
-     "Stock Research Platform and Advisory Services in Indian Stock Market | marketsmithindia.com - MarketSmith India",
-     "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs - Livemint"
+     "Cipla Ltd. (CIPLA) 52 Week High Streak: Second Straight Session Near Peak - Univest",
+     "Sensex Today Trades High | Nifty Above 25,900 | Sun Pharma & Cipla Top Gainer - Equitymaster",
+     "Quality Chemical founders move to buy Africa Capitalworks\u2019 46% stake - Daily Monitor"
     ],
     "EICHERMOT.NS": [
-     "TVS Motor Company Limited (TVSMOTOR.BO) stock price, news, quote and history - Yahoo Finance Australia",
-     "VECV to keep investing every year to capture strong demand: MD B Srinivas - The Economic Times",
-     "VE Commercial Vehicles expects market share gains with Eicher Pro 7000, sees CV demand staying strong - CNBC TV18"
+     "Six Stocks To Buy Today, December 14: Apollo Tyres, Endurance Technologies, Eicher Motors, And More - NDTV Profit",
+     "Consistent gainers: 9 Nifty stocks that have risen every year since 2022 - Business Standard",
+     "Sun Pharma rises 3% on Organon acquisition; Nomura sees move as positive - Business Standard"
     ],
     "HEROMOTOCO.NS": [
-     "TVS to Tata Motors: JP Morgan names 3 preferred auto sector picks as demand holds - The Financial Express",
-     "Ola Electric Shares Rise 12% in Two Sessions After Mukul Agrawal Discloses 1.09% Stake in the Company - Kotak Neo",
-     "Festive demand remains strong, auto stock correction opens window for selective buying: Equirus - ANI News"
+     "Hero MotoCorp Shares Fall 6% As MoRTH Proposes Mandatory ABS For Two-Wheelers - NDTV Profit",
+     "Hero MotoCorp shares fall over 4% as govt proposes mandatory ABS, two helmets with every two-wheeler - Moneycontrol.com",
+     "Hero MotoCorp, TVS Motor, Bajaj Auto shares fall up to 5% on stricter two-wheeler norms; Details here - CNBC TV18"
     ],
     "BPCL.NS": [
-     "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy? - Livemint",
-     "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs - Livemint",
-     "India Inc.\u2019s profit party faces GDP test - Livemint"
+     "Organic Recycling Systems Advances BPCL Biogas Projects and Raises \u20b927.74 Crore at Its Subsidiary | EquityBulls - Howl.Link",
+     "ORSL subsidiary raises \u20b927.74 crore as BPCL project execution begins - scanx.trade",
+     "Organic Recycling Systems Limited Proposes \u20b927.74 Crore Raise - Multibagg AI"
     ],
     "GRASIM.NS": [
-     "Grasim Industries Share Price - Upstox",
-     "Stocks to Watch Today: Fortis Healthcare, AU Small Finance Bank, Grasim Industries, UPL and More on 8 December 2026 - Kotak Neo",
-     "Grasim to Astral: Morgan Stanley\u2019s top materials picks with 10% to 38% upside potential - The Financial Express"
+     "Svatantra Microfin IPO: Ananya Birla\u2019s microlender sets \u20b9104\u2013 \u20b9110 price band for \u20b92,115 crore issue - Livemint",
+     "Adon Agro Commoditie Nine Monthly results - The Economic Times",
+     "Consistent gainers: 9 Nifty stocks that have risen every year since 2022 - Business Standard"
     ],
     "NESTLEIND.NS": [
-     "Nestle India confirms participation in Goldman Sachs consumer forum - scanx.trade",
-     "Nestl\u00e9 India NESTLEIND Goldman Sachs Forum 2026 Update - Kalkine India",
-     "India Inc.\u2019s profit party faces GDP test - Livemint"
+     "Nestle India slides Monday, underperforms competitors - MarketWatch",
+     "Milky Mist Dairy Food Limited Share Price - Upstox",
+     "Adon Agro Commoditie Nine Monthly results - The Economic Times"
     ],
     "TRENT.NS": [
-     "Most Active Stocks Today, December 10, 2026 at 12:00 PM IST - HDFC Sky",
-     "Stock markets turn negative after initial gains; IT, metal stocks drag - The New Indian Express",
-     "Stock markets turn negative after initial gains; IT, metal stocks drag - The Hindu"
+     "Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty and Sensex on Monday - The Economic Times",
+     "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
+     "Form 4 LeMaitre Vascular Inc: Trent G. Kamke (Senior V. P., Operations) For: 3 September - Investing.com India"
     ],
     "BEL.NS": [
-     "Bharat Electronics secures additional order worth \u20b9755 crore; everything investors should know - Upstox",
-     "RVNL Signs MoU With Bharat Electronics for Rail and Metro Technologies; Shares Rise 0.48% - HDFC Sky",
-     "Why is Bharat Electronics stock climbing today? - Investing.com"
+     "Broker\u2019s Call: Bharat Electronics (Buy) - BusinessLine",
+     "Buy Bharat Electronics; target of Rs 517: Geojit Financial Services - TradingView",
+     "Buy Bharat Electronics; target of Rs 517: Geojit Financial Services - Moneycontrol.com"
     ]
    },
    "prev_close": {
-    "RELIANCE.NS": 1324.9,
-    "HDFCBANK.NS": 866.5,
-    "ICICIBANK.NS": 1665.3,
-    "INFY.NS": 1252.8,
-    "TCS.NS": 2693.0,
-    "SBIN.NS": 1132.5,
-    "AXISBANK.NS": 1418.3,
-    "KOTAKBANK.NS": 518.7,
-    "ITC.NS": 300.5,
-    "BHARTIARTL.NS": 2030.9,
-    "HINDUNILVR.NS": 2233.6,
-    "BAJFINANCE.NS": 1090.9,
-    "MARUTI.NS": 13500.0,
-    "SUNPHARMA.NS": 1937.1,
-    "TITAN.NS": 4765.8,
-    "ULTRACEMCO.NS": 12235.0,
-    "ASIANPAINT.NS": 2575.8,
-    "HCLTECH.NS": 1604.6,
-    "WIPRO.NS": 204.29,
-    "TECHM.NS": 962.25,
-    "NTPC.NS": 317.8,
-    "POWERGRID.NS": 269.0,
-    "ONGC.NS": 221.59,
-    "COALINDIA.NS": 389.2,
-    "TATASTEEL.NS": 163.75,
-    "JSWSTEEL.NS": 1358.6,
-    "HINDALCO.NS": 928.25,
-    "ADANIENT.NS": 2514.0,
-    "ADANIPORTS.NS": 1909.0,
-    "M&M.NS": 3366.0,
-    "BAJAJFINSV.NS": 1831.0,
-    "INDUSINDBK.NS": 978.0,
-    "DRREDDY.NS": 1444.0,
-    "CIPLA.NS": 1487.0,
-    "EICHERMOT.NS": 8229.0,
-    "HEROMOTOCO.NS": 5435.0,
-    "BPCL.NS": 297.15,
-    "GRASIM.NS": 3139.2,
-    "NESTLEIND.NS": 1297.0,
-    "TRENT.NS": 3295.0,
-    "BEL.NS": 411.7,
-    "^NSEI": 25963.35
+    "RELIANCE.NS": 1284.7,
+    "HDFCBANK.NS": 867.65,
+    "ICICIBANK.NS": 1674.0,
+    "INFY.NS": 1204.0,
+    "TCS.NS": 2646.6,
+    "SBIN.NS": 1141.0,
+    "AXISBANK.NS": 1467.5,
+    "KOTAKBANK.NS": 520.5,
+    "LT.NS": 4163.5,
+    "ITC.NS": 305.5,
+    "BHARTIARTL.NS": 2024.0,
+    "HINDUNILVR.NS": 2198.8,
+    "BAJFINANCE.NS": 1096.0,
+    "MARUTI.NS": 13750.0,
+    "SUNPHARMA.NS": 1927.0,
+    "TITAN.NS": 4811.8,
+    "ULTRACEMCO.NS": 12200.0,
+    "ASIANPAINT.NS": 2616.6,
+    "HCLTECH.NS": 1536.1,
+    "WIPRO.NS": 197.74,
+    "TECHM.NS": 955.5,
+    "NTPC.NS": 318.2,
+    "POWERGRID.NS": 265.45,
+    "ONGC.NS": 219.29,
+    "COALINDIA.NS": 389.55,
+    "TATASTEEL.NS": 161.3,
+    "JSWSTEEL.NS": 1307.2,
+    "HINDALCO.NS": 905.45,
+    "ADANIENT.NS": 2475.4,
+    "ADANIPORTS.NS": 1872.6,
+    "M&M.NS": 3480.0,
+    "BAJAJFINSV.NS": 1865.0,
+    "INDUSINDBK.NS": 974.75,
+    "DRREDDY.NS": 1367.8,
+    "CIPLA.NS": 1496.0,
+    "EICHERMOT.NS": 8301.0,
+    "HEROMOTOCO.NS": 5502.5,
+    "BPCL.NS": 305.0,
+    "GRASIM.NS": 3156.3,
+    "NESTLEIND.NS": 1287.7,
+    "TRENT.NS": 3225.0,
+    "BEL.NS": 421.0,
+    "^NSEI": 25921.8
    }
   },
-  "finalized": true
+  "finalized": false
  }
 }
