@@ -1,13 +1,13 @@
 {
  "equity": 101401.95,
- "days_done": 5,
+ "days_done": 6,
  "day": {
   "date": "2026-12-15",
   "realized": 0.0,
   "peak": 0.0,
   "entered": false,
   "halted": false,
-  "halt_reason": "",
+  "halt_reason": "recovered after restart",
   "traded": [],
   "n_trades": 0,
   "positions": {},
@@ -313,6 +313,6 @@
     "^NSEI": 25921.8
    }
   },
-  "finalized": false
+  "finalized": true
  }
 }
