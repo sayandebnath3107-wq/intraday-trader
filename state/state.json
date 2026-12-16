@@ -24,7 +24,7 @@
     "best": 2021.300048828125,
     "time": "2026-12-16T09:16:01.000134+05:30",
     "reason": "gap +2.17%, NIFTY gap -0.54%",
-    "checked_until": "2026-12-16T09:32:00+05:30"
+    "checked_until": "2026-12-16T09:38:00+05:30"
    },
    "LT.NS": {
     "side": -1,
@@ -36,7 +36,7 @@
     "best": 4272.0,
     "time": "2026-12-16T09:16:01.000134+05:30",
     "reason": "gap +2.14%, NIFTY gap -0.54%",
-    "checked_until": "2026-12-16T09:32:00+05:30"
+    "checked_until": "2026-12-16T09:38:00+05:30"
    }
   },
   "ctx": {
@@ -368,14 +368,14 @@
   "finalized": false,
   "index_gap": -0.00541,
   "live": {
-   "time": "09:33",
+   "time": "09:39",
    "realized": 0.0,
-   "unrealized": 3541.16,
+   "unrealized": 3738.75,
    "last": {
-    "SUNPHARMA.NS": 2025.4,
-    "LT.NS": 4292.0
+    "SUNPHARMA.NS": 2026.8,
+    "LT.NS": 4285.6
    },
-   "total": 3541.16
+   "total": 3738.75
   }
  }
 }
