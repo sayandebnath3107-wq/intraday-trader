@@ -15,14 +15,14 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 | Total trades | 4 |
 | Win rate | 50% |
 
-## Today 2026-12-16 (live, updated 09:51 IST)
+## Today 2026-12-16 (live, updated 09:57 IST)
 
-**Day P&L: Rs +3,033** (booked Rs +0, open Rs +3,033) | Status: holding
+**Day P&L: Rs +2,027** (booked Rs +0, open Rs +2,027) | Status: holding
 
 | Stock | Side | Qty | Entry | Last | Stop | Open P&L |
 |---|---|---|---|---|---|---|
-| SUNPHARMA.NS | SHORT | 124 | 2030.29 | 2029.5 | 2051.21 | +98 |
-| LT.NS | SHORT | 58 | 4342.6 | 4292.0 | 4387.34 | +2,935 |
+| SUNPHARMA.NS | SHORT | 124 | 2030.29 | 2033.4 | 2051.21 | -386 |
+| LT.NS | SHORT | 58 | 4342.6 | 4301.0 | 4387.34 | +2,413 |
 
 
 ## Daily results
