@@ -1,6 +1,6 @@
 {
- "equity": 101401.95,
- "days_done": 6,
+ "equity": 101551.87,
+ "days_done": 7,
  "day": {
   "date": "2026-12-16",
   "realized": 149.92,
@@ -340,7 +340,7 @@
     "^NSEI": 25931.5
    }
   },
-  "finalized": false,
+  "finalized": true,
   "index_gap": -0.00541,
   "live": {
    "time": "20:02",
