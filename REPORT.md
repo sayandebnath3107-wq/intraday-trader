@@ -12,17 +12,12 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 | Losing days | 0 |
 | Worst day | Rs 0 |
 | Max drawdown | Rs 0 |
-| Total trades | 4 |
+| Total trades | 6 |
 | Win rate | 50% |
 
-## Today 2026-12-16 (live, updated 10:27 IST)
+## Today 2026-12-16 (live, updated 20:02 IST)
 
-**Day P&L: Rs -750** (booked Rs +0, open Rs -750) | Status: holding
-
-| Stock | Side | Qty | Entry | Last | Stop | Open P&L |
-|---|---|---|---|---|---|---|
-| SUNPHARMA.NS | SHORT | 124 | 2030.29 | 2041.3 | 2051.21 | -1,365 |
-| LT.NS | SHORT | 58 | 4342.6 | 4332.0 | 4387.34 | +615 |
+**Day P&L: Rs +150** (booked Rs +150, open Rs +0) | Status: end of day
 
 
 ## Daily results
@@ -40,6 +35,8 @@ Starting capital: Rs 100,000 | Goal: Rs 5,000/day for 60 days
 
 | Date | Stock | Side | Qty | Entry | Exit | Net | Why exit |
 |---|---|---|---|---|---|---|---|
+| 2026-12-16 | LT.NS | SHORT | 58 | 4342.6 | 4289.29 | 2,956 | square-off 15:10 |
+| 2026-12-16 | SUNPHARMA.NS | SHORT | 124 | 2030.29 | 2051.83 | -2,806 | stop-loss |
 | 2026-12-03 | HINDALCO.NS | SHORT | 135 | 922.32 | 922.6 | -128 | recovered after restart |
 | 2026-12-03 | ICICIBANK.NS | SHORT | 75 | 1660.1 | 1639.49 | 1,455 | recovered after restart |
 | 2026-12-03 | ADANIPORTS.NS | SHORT | 65 | 1909.33 | 1913.97 | -393 | recovered after restart |
